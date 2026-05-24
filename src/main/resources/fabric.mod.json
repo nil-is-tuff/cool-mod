@@ -3,13 +3,13 @@
 	"id": "cool-mod",
 	"version": "${version}",
 	"name": "Cool Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "This is so tuff",
 	"authors": [
-		"Me!"
+		"sol_cheio"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/nil-is-tuff/cool-mod"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/cool-mod/icon.png",
